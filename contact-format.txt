@@ -1,0 +1,2 @@
+Contact Field Format:
+Each student record can include an optional phone number or email address at the end of the line (e.g., 101, Ayesha Khan, Software Engineering, 0300-1234567).
